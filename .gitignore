@@ -1,0 +1,5 @@
+﻿Phishing_Recognition/.venv/
+Phishing_Recognition/.idea/
+__pycache__/
+*.pyc
+.env
